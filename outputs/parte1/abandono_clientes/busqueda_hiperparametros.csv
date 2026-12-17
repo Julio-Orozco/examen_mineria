@@ -1,0 +1,4 @@
+modelo,mejor_ROC_AUC_CV,ROC_AUC_train_CV,diferencia_train_validación,mejores_parámetros,candidatos,pliegues,ajustes_totales,tiempo_segundos
+Gradient Boosting,0.8613952130566626,0.9106623891921142,0.04926717613545162,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__n_estimators': 200}",4,5,20,10.835154117999991
+Random Forest,0.8533075436304195,0.9848055574336918,0.1314980138032723,"{'model__class_weight': None, 'model__max_depth': 12, 'model__min_samples_leaf': 3, 'model__n_estimators': 150}",8,5,40,22.093762018000234
+Regresión logística,0.7699761758254678,0.7750849886045291,0.005108812779061278,"{'model__alpha': 1.0, 'model__class_weight': 'balanced'}",6,5,30,5.694503387999248
